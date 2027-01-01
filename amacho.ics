@@ -6,76 +6,83 @@ METHOD:PUBLISH
 X-WR-CALNAME:海士町 週間天気予報
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-SUMMARY:海士町: 雪 明け方 まで 雨 所により 夕方 まで 雷
-  を伴う
+SUMMARY:海士町: 雪 所により 雷 を伴う
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20270101T014730Z
+DTSTAMP:20270101T170536Z
 UID:2027-01-01-weather@amacho-weather
 DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：雪 
- 明け方 まで 雨 所により 夕方 まで 雷 を伴う\n■ 降水
- 確率：60%\n■ 最高/最低気温：-℃ / -℃\n\n発表元：気象
- 庁
+ 所により 雷 を伴う\n■ 降水確率：60%\n■ 最高/最低気
+ 温：-℃ / -℃\n\n発表元：気象庁
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:海士町: 雪 時々 くもり 所により 朝 から 雷 を伴
- う 5℃/0℃
+SUMMARY:海士町: 雪 所により 雷 を伴う
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20270101T014730Z
+DTSTAMP:20270101T170536Z
 UID:2027-01-02-weather@amacho-weather
 DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：雪 
- 時々 くもり 所により 朝 から 雷 を伴う\n■ 降水確率
- ：70%\n■ 最高/最低気温：5℃ / 0℃\n\n発表元：気象庁
+ 所により 雷 を伴う\n■ 降水確率：70%\n■ 最高/最低気
+ 温：-℃ / -℃\n\n発表元：気象庁
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:海士町: くもり一時雪 5℃/1℃
+SUMMARY:海士町: くもり 一時 雪 4℃/0℃
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20270101T014730Z
+DTSTAMP:20270101T170536Z
 UID:2027-01-03-weather@amacho-weather
 DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：く
- もり一時雪\n■ 降水確率：60%\n■ 最高/最低気温：5℃ / 
- 1℃\n\n発表元：気象庁
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:海士町: くもり 7℃/1℃
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-DTSTAMP:20270101T014730Z
-UID:2027-01-04-weather@amacho-weather
-DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：く
- もり\n■ 降水確率：60%\n■ 最高/最低気温：7℃ / 1℃\n\n
- 発表元：気象庁
+ もり 一時 雪\n■ 降水確率：80%\n■ 最高/最低気温：4℃ 
+ / 0℃\n\n発表元：気象庁
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:海士町: くもり 7℃/2℃
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-DTSTAMP:20270101T014730Z
-UID:2027-01-05-weather@amacho-weather
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DTSTAMP:20270101T170536Z
+UID:2027-01-04-weather@amacho-weather
 DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：く
- もり\n■ 降水確率：50%\n■ 最高/最低気温：7℃ / 2℃\n\n
+ もり\n■ 降水確率：70%\n■ 最高/最低気温：7℃ / 2℃\n\n
  発表元：気象庁
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:海士町: くもり 7℃/1℃
+SUMMARY:海士町: くもり 6℃/2℃
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20270101T170536Z
+UID:2027-01-05-weather@amacho-weather
+DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：く
+ もり\n■ 降水確率：50%\n■ 最高/最低気温：6℃ / 2℃\n\n
+ 発表元：気象庁
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:海士町: くもり 6℃/1℃
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20270101T014730Z
+DTSTAMP:20270101T170536Z
 UID:2027-01-06-weather@amacho-weather
 DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：く
- もり\n■ 降水確率：50%\n■ 最高/最低気温：7℃ / 1℃\n\n
+ もり\n■ 降水確率：50%\n■ 最高/最低気温：6℃ / 1℃\n\n
  発表元：気象庁
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:海士町: くもり 5℃/1℃
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20270101T014730Z
+DTSTAMP:20270101T170536Z
 UID:2027-01-07-weather@amacho-weather
 DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：く
  もり\n■ 降水確率：50%\n■ 最高/最低気温：5℃ / 1℃\n\n
+ 発表元：気象庁
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:海士町: くもり 6℃/1℃
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DTSTAMP:20270101T170536Z
+UID:2027-01-08-weather@amacho-weather
+DESCRIPTION:【海士町（隠岐）の天気予報】\n■ 天気：く
+ もり\n■ 降水確率：50%\n■ 最高/最低気温：6℃ / 1℃\n\n
  発表元：気象庁
 END:VEVENT
 END:VCALENDAR
